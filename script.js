@@ -148,7 +148,7 @@ $(document).ready(function() {
         }
 
         offsetX += dx / scale;
-        offsetY += dy / scale;
+        offset  Y += dy / scale;
         updateMapTransform();
 
         lastMouseX = e.pageX;
